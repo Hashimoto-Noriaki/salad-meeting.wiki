@@ -1,0 +1,1 @@
+.text { line-height: 2; } の line-height: 2; は、「行の高さがフォントサイズの2倍になる
